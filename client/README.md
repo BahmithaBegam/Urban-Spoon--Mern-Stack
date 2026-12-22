@@ -159,6 +159,11 @@ This project is structured as a monorepo with separate `client/` (Frontend) and 
 
 ---
 
+## 🌐 Live Demo
+
+- **Frontend (Vercel):** https://urban-spoon-mern-stack.vercel.app
+- **Backend API (Render):** https://urban-spoon-mern-stack.onrender.com
+
 ## 👩‍💻 Author
 
 - **Name:** Bahmitha Begam K

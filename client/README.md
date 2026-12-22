@@ -163,7 +163,7 @@ This project is structured as a monorepo with separate `client/` (Frontend) and 
 
 - **Name:** Bahmitha Begam K
 - **Role:** Computer Science Engineering Undergraduate & Full-Stack Developer
-- **GitHub:** [@BahmithaBegam](https://github.com/BahmithaBegam)
+- **GitHub:** https://github.com/BahmithaBegam/Urban-Spoon--Mern-Stack
 - **Location:** Madurai, Tamil Nadu, India
 
 ---

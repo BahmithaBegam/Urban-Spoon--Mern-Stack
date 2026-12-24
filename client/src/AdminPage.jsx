@@ -9,8 +9,8 @@ export default function AdminPage() {
     setLoading(true);
     setErrorMsg('');
     try {
-      const res = await fetch('http://localhost:5000/api/inquiries');
-      const result = await res.json();
+     const res = await fetch('https://urban-spoon-mern-stack.onrender.com/api/inquiries');
+     const result = await res.json();
       if (!res.ok || !result.success) {
         throw new Error(result.message || 'Failed to fetch inquiries');
       }
